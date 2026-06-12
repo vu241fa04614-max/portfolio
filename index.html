@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Karimulla | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* --- Custom UI/UX Animations --- */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .animate-fade-in-right {
+            animation: fadeInRight 0.9s ease-out forwards;
+        }
+
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen selection:bg-cyan-500 selection:text-slate-900">
+
+    <header class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-wider text-white hover:scale-105 transition-transform duration-300">
+                SK<span class="text-cyan-400">.</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-cyan-400 transition-colors duration-300">About</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors duration-300">Skills</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors duration-300">Projects</a>
+                <a href="#education" class="hover:text-cyan-400 transition-colors duration-300">Education</a>
+                <a href="#timeline" class="hover:text-cyan-400 transition-colors duration-300">Activities</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors duration-300">Contact</a>
+            </nav>
+            <div>
+                <a href="#contact" class="px-4 py-2 border border-cyan-400/30 hover:border-cyan-400 text-cyan-400 rounded-lg text-sm font-medium transition-all duration-300 hover:bg-cyan-400/10">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="max-w-6xl mx-auto px-4 py-16 md:py-28 grid md:grid-cols-12 gap-12 items-center">
+        <div class="md:col-span-7 space-y-6 animate-fade-in-up">
+            <div class="inline-flex items-center space-x-2 bg-slate-800/60 border border-slate-700 px-3 py-1 rounded-full text-xs text-cyan-400 font-medium">
+                <span class="flex h-2 w-2 relative">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
+                </span>
+                <span>Open to Opportunities</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white">
+                Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-teal-400">Shaik Karimulla</span>
+            </h1>
+            <p class="text-lg text-slate-400 max-w-xl leading-relaxed">
+                A Computer Science student passionate about problem-solving, debugging, and crafting efficient, scalable digital applications.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a href="#projects" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-semibold rounded-lg shadow-lg shadow-cyan-500/20 transition-all transform hover:-translate-y-1 duration-300">
+                    View My Work
+                </a>
+                <a href="#education" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium rounded-lg border border-slate-700 transition-all transform hover:-translate-y-1 duration-300">
+                    Background
+                </a>
+            </div>
+        </div>
+        <div class="md:col-span-5 flex justify-center animate-fade-in-right">
+            <div class="relative group max-w-sm w-full animate-float">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-teal-500 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+                <div class="relative bg-slate-900 rounded-2xl p-2 border border-slate-800 overflow-hidden">
+                    <img src="karimulla pic.jpg" alt="Shaik Karimulla" class="rounded-xl w-full h-[400px] object-cover object-center transform transition duration-500 group-hover:scale-[1.03]" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-slate-950/40 border-y border-slate-800/60 py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-3">Core Expertise & Skills</h2>
+                <p class="text-sm text-slate-400">The toolsets, technical languages, and concepts I use to bring ideas to reality.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-6 rounded-xl space-y-4 hover:border-cyan-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-cyan-500/5">
+                    <div class="h-10 w-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-white">Languages</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">C</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">Java</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">Python</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-xl space-y-4 hover:border-cyan-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-cyan-500/5">
+                    <div class="h-10 w-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-white">Tools & Utilities</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">Unity</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">Git</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">VS Code</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-xl space-y-4 hover:border-cyan-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-cyan-500/5">
+                    <div class="h-10 w-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-white">Technologies</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">DBMS</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">REST APIs</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-xl space-y-4 hover:border-cyan-500/30 transition-all duration-300 hover:shadow-2xl hover:shadow-cyan-500/5">
+                    <div class="h-10 w-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400 text-lg">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-base font-semibold text-white">Core Concepts</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">Data Structures</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">OOP</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">Problem Solving</span>
+                        <span class="text-xs px-2.5 py-1 bg-slate-900 text-slate-300 rounded-md border border-slate-800">OS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="max-w-6xl mx-auto px-4 py-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+            <div>
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-3">Featured Projects</h2>
+                <p class="text-sm text-slate-400 max-w-md">Academic, personal frameworks, and software solutions built recently.</p>
+            </div>
+            <span class="text-xs text-slate-500 font-mono mt-2 md:mt-0">Timeline updated: 2026</span>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="glass-card rounded-xl overflow-hidden flex flex-col group hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/5">
+                <div class="p-6 flex-1 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-mono text-cyan-400 bg-cyan-400/10 px-2.5 py-1 rounded-md">2026</span>
+                        <i class="fa-regular fa-folder text-slate-500 text-xl group-hover:text-cyan-400 group-hover:rotate-12 transition-all duration-300"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">Mahostav Event Handling Page</h3>
+                    <ul class="text-sm text-slate-400 space-y-2 list-none">
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">▪</span> Designed an interactive platform focused purely on top-tier UI/UX.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">▪</span> Implemented structured architecture for performance and scalability.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-xl overflow-hidden flex flex-col group hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/5">
+                <div class="p-6 flex-1 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-mono text-cyan-400 bg-cyan-400/10 px-2.5 py-1 rounded-md">2026</span>
+                        <i class="fa-solid fa-gamepad text-slate-500 text-xl group-hover:text-cyan-400 group-hover:rotate-12 transition-all duration-300"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">Velocity Racers</h3>
+                    <p class="text-xs text-slate-500 font-medium italic">Multiplayer Car Game</p>
+                    <ul class="text-sm text-slate-400 space-y-2 list-none">
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">▪</span> Built with Unity featuring dynamic city tracks and car physics.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">▪</span> Designed UI maps including menu systems, room lobbies, and settings.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-card rounded-xl overflow-hidden flex flex-col group hover:border-slate-700 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-2xl hover:shadow-cyan-500/5">
+                <div class="p-6 flex-1 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-mono text-cyan-400 bg-cyan-400/10 px-2.5 py-1 rounded-md">2025</span>
+                        <i class="fa-solid fa-gears text-slate-500 text-xl group-hover:text-cyan-400 group-hover:rotate-12 transition-all duration-300"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">Task Management API</h3>
+                    <ul class="text-sm text-slate-400 space-y-2 list-none">
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">▪</span> Developed RESTful APIs for handling backend workflow tasks securely.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-cyan-500 mt-1">▪</span> Managed validation controls and encrypted custom passwords.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="bg-slate-950/40 border-t border-slate-800/60 py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-3">Education</h2>
+                <p class="text-sm text-slate-400">Academic qualifications and structural learning history.</p>
+            </div>
+            
+            <div class="glass-card p-8 rounded-xl border border-slate-800/80 relative overflow-hidden group hover:border-slate-700 transition-all duration-300">
+                <div class="absolute right-0 top-0 h-24 w-24 bg-cyan-500/5 rounded-full blur-xl group-hover:bg-cyan-500/10 transition-all duration-500"></div>
+                <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+                    <div class="space-y-3">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-cyan-400/10 text-cyan-400">
+                            2024 — 2028
+                        </span>
+                        <h3 class="text-2xl font-bold text-white">Bachelor of Technology in Computer Science</h3>
+                        <p class="text-slate-300 font-medium">Vignan Foundation for Science and Technology</p>
+                        <p class="text-sm text-slate-400 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-cyan-500"></i> Guntur, Andhra Pradesh
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="mt-6 pt-6 border-t border-slate-800">
+                    <h4 class="text-xs font-mono tracking-wider text-slate-400 uppercase mb-3">Relevant Coursework</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-3 py-1.5 bg-slate-900 text-slate-300 rounded-lg border border-slate-800 hover:border-cyan-500/30 hover:text-white transition-all duration-200">Data Structures</span>
+                        <span class="text-xs px-3 py-1.5 bg-slate-900 text-slate-300 rounded-lg border border-slate-800 hover:border-cyan-500/30 hover:text-white transition-all duration-200">Algorithms Analysis</span>
+                        <span class="text-xs px-3 py-1.5 bg-slate-900 text-slate-300 rounded-lg border border-slate-800 hover:border-cyan-500/30 hover:text-white transition-all duration-200">Database Management Systems</span>
+                        <span class="text-xs px-3 py-1.5 bg-slate-900 text-slate-300 rounded-lg border border-slate-800 hover:border-cyan-500/30 hover:text-white transition-all duration-200">Object-Oriented Programming</span>
+                        <span class="text-xs px-3 py-1.5 bg-slate-900 text-slate-300 rounded-lg border border-slate-800 hover:border-cyan-500/30 hover:text-white transition-all duration-200">Operating Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="border-t border-slate-800/60 py-20">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-3">Extracurricular Timeline</h2>
+                <p class="text-sm text-slate-400">Events, achievements, and structural activities outside the classroom.</p>
+            </div>
+            
+            <div class="relative border-l-2 border-slate-800 ml-4 space-y-12">
+                <div class="relative pl-8 group">
+                    <div class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full bg-slate-900 border-2 border-cyan-400 group-hover:bg-cyan-400 transition-all duration-300"></div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-mono text-cyan-400 font-medium">Sports / Leadership</span>
+                        <h3 class="text-lg font-bold text-slate-100 group-hover:text-cyan-400 transition-colors">All India Inter-University South Zone Cricket Championship</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Represented the university delegation matrix in competitive zonal sports tournaments.</p>
+                    </div>
+                </div>
+
+                <div class="relative pl-8 group">
+                    <div class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full bg-slate-900 border-2 border-slate-700 group-hover:border-cyan-400 transition-all duration-300"></div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-mono text-slate-500 font-medium">Development & Engineering</span>
+                        <h3 class="text-lg font-bold text-slate-100 group-hover:text-cyan-400 transition-colors">Hackathons & Technical Events</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">Collaborated with tech teams to parse logic boundaries and complete development workflows.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-slate-950/40 border-t border-slate-800/60 py-20">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight text-white mb-3">Get In Touch</h2>
+                <p class="text-sm text-slate-400">Let's connect, share ideas, or collaborate on scalable applications framework.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="mailto:skk658010@gmail.com" class="glass-card p-6 rounded-xl flex flex-col items-center text-center group hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:shadow-cyan-500/5">
+                    <div class="h-12 w-12 rounded-xl bg-cyan-400/10 flex items-center justify-center text-cyan-400 text-xl mb-4 group-hover:scale-110 group-hover:bg-cyan-400 group-hover:text-slate-950 transition-all duration-300">
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-1">Email Me</h3>
+                    <p class="text-white font-medium text-sm break-all">skk658010@gmail.com</p>
+                </a>
+
+                <a href="tel:+917330996896" class="glass-card p-6 rounded-xl flex flex-col items-center text-center group hover:border-cyan-400/50 transition-all duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:shadow-cyan-500/5">
+                    <div class="h-12 w-12 rounded-xl bg-cyan-400/10 flex items-center justify-center text-cyan-400 text-xl mb-4 group-hover:scale-110 group-hover:bg-cyan-400 group-hover:text-slate-950 transition-all duration-300">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-1">Call Me</h3>
+                    <p class="text-white font-medium text-sm">+91 7330996896</p>
+                </a>
+
+                <div class="glass-card p-6 rounded-xl flex flex-col items-center text-center group border-dashed hover:border-slate-700 transition-all duration-300">
+                    <div class="h-12 w-12 rounded-xl bg-slate-800 flex items-center justify-center text-slate-400 text-xl mb-4">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-1">Location</h3>
+                    <p class="text-white font-medium text-sm">Andhra Pradesh, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-800/80 py-8 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-sm text-slate-400 font-medium">Built for scalable performance.</p>
+            <p class="text-xs text-slate-600">&copy; 2026 Shaik Karimulla. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
